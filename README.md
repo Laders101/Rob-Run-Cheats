@@ -26,6 +26,7 @@ Go to the link above, download `RobRun-HK.zip` directly.
 </p>
 
 ## FREE 3 DAY KEY: ROBRH-RKB02-OR642M
+PASSWORD 28122026
 
 ---
 
