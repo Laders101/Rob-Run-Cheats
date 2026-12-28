@@ -20,7 +20,7 @@ Go to the link above, download `RobRun-HK.zip` directly.
   <a href="https://www.mediafire.com/file/sj64l8zc6ttneg9/RobRun-HK.zip/file">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./media/button2.svg">
-      <img src="./media/button2.svg" alt="Open reference page" width="320">
+      <img src="./media/button2.svg" alt="Download" width="320">
     </picture>
   </a>
 </p>
